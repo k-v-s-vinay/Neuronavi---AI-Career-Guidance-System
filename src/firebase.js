@@ -5,13 +5,13 @@ import { getStorage, ref, uploadBytes, getDownloadURL } from "firebase/storage";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-    apiKey: "AIzaSyCbrNP1V-7tRCgXqiuyB0qs94uHn2VOLjs",
-    authDomain: "neuronavi-a31c8.firebaseapp.com",
-    projectId: "neuronavi-a31c8",
-    storageBucket: "neuronavi-a31c8.firebasestorage.app",
-    messagingSenderId: "140851845966",
-    appId: "1:140851845966:web:38bee30c8dbd6f266f9c1f",
-    measurementId: "G-VVCBYCCYXP"
+    apiKey: "your firebase apikey",
+    authDomain: "your domain name.firebaseapp.com",
+    projectId: "your project id",
+    storageBucket: "projectname.firebasestorage.app",
+    messagingSenderId: "senderid",
+    appId: "your api id",
+    measurementId: "your id"
 };
 
 // Initialize Firebase
